@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "synthetic-respondent-eval"
+version = "0.1.0"
+description = "Offline evaluation suite and agent skill for benchmarking synthetic survey respondents and digital twins against human ground truth."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.10"
+dependencies = [
+    "absl-py>=2.0",
+    "matplotlib>=3.7",
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "pyarrow>=14.0",
+    "scipy>=1.10",
+]
+
+[project.scripts]
+synthetic-respondent-eval = "synthetic_respondent_eval.evaluate_predictions:main_cli"
+synthetic-respondent-validity = "synthetic_respondent_eval.validity_extensions_report:main_cli"
+synthetic-respondent-compare = "synthetic_respondent_eval.paired_run_comparison:main_cli"
+
+[tool.setuptools.packages.find]
+where = ["src"]
