@@ -5,9 +5,11 @@ LLM-agnostic agent skill for benchmarking synthetic survey respondents,
 digital twins, and AI personas against matched human survey and interview
 ground truth.
 
-> **Disclaimer:** This is not an officially supported Google product. This
-> project is not eligible for the
-> [Google Open Source Software Vulnerability Rewards Program](https://bughunters.google.com/open-source-security).
+> **Disclaimer:** This is not an officially supported Google product.
+> Eligibility for the
+> [Google Open Source Software Vulnerability Rewards Program](https://bughunters.google.com/open-source-security)
+> is determined by the
+> [Google Open Source Software Vulnerability Reward Program Rules](https://bughunters.google.com/about/rules/open-source/google-open-source-software-vulnerability-reward-program-rules).
 
 ## What It Measures (Six-Metric Scorecard)
 
