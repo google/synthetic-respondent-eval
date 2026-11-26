@@ -1,0 +1,109 @@
+user_id,study_id,data_description,options,ground_truth_point,predicted_response_text,iteration_id,is_dropped
+u000,s1,[single] How satisfied are you with the editor?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Satisfied,Satisfied,1,False
+u001,s1,[single] How satisfied are you with the editor?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Satisfied,Very dissatisfied,1,False
+u002,s1,[single] How satisfied are you with the editor?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Neutral,Neutral,1,False
+u003,s1,[single] How satisfied are you with the editor?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Dissatisfied,Neutral,1,False
+u004,s1,[single] How satisfied are you with the editor?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Very satisfied,Very satisfied,1,False
+u005,s1,[single] How satisfied are you with the editor?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Neutral,Neutral,1,False
+u006,s1,[single] How satisfied are you with the editor?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Very dissatisfied,Very dissatisfied,1,False
+u007,s1,[single] How satisfied are you with the editor?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Satisfied,Satisfied,1,False
+u008,s1,[single] How satisfied are you with the editor?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Neutral,Neutral,1,False
+u009,s1,[single] How satisfied are you with the editor?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Satisfied,Satisfied,1,False
+u010,s1,[single] How satisfied are you with the editor?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Satisfied,Satisfied,1,False
+u011,s1,[single] How satisfied are you with the editor?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Neutral,Neutral,1,False
+u012,s1,[single] How satisfied are you with the editor?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Dissatisfied,Dissatisfied,1,False
+u013,s1,[single] How satisfied are you with the editor?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Satisfied,Satisfied,1,False
+u014,s1,[single] How satisfied are you with the editor?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Dissatisfied,Satisfied,1,False
+u015,s1,[single] How satisfied are you with the editor?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Neutral,Neutral,1,False
+u016,s1,[single] How satisfied are you with the editor?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Neutral,Neutral,1,False
+u017,s1,[single] How satisfied are you with the editor?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Dissatisfied,Satisfied,1,False
+u000,s1,[single] How satisfied are you with the upload flow?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Neutral,Neutral,1,False
+u001,s1,[single] How satisfied are you with the upload flow?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Satisfied,Satisfied,1,False
+u002,s1,[single] How satisfied are you with the upload flow?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Neutral,Neutral,1,False
+u003,s1,[single] How satisfied are you with the upload flow?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Satisfied,Satisfied,1,False
+u004,s1,[single] How satisfied are you with the upload flow?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Satisfied,Very dissatisfied,1,False
+u005,s1,[single] How satisfied are you with the upload flow?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Neutral,Very satisfied,1,False
+u006,s1,[single] How satisfied are you with the upload flow?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Very dissatisfied,Very dissatisfied,1,False
+u007,s1,[single] How satisfied are you with the upload flow?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Neutral,Neutral,1,False
+u008,s1,[single] How satisfied are you with the upload flow?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Satisfied,Satisfied,1,False
+u009,s1,[single] How satisfied are you with the upload flow?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Satisfied,Very dissatisfied,1,False
+u010,s1,[single] How satisfied are you with the upload flow?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Neutral,Neutral,1,False
+u011,s1,[single] How satisfied are you with the upload flow?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Neutral,Dissatisfied,1,False
+u012,s1,[single] How satisfied are you with the upload flow?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Neutral,Neutral,1,False
+u013,s1,[single] How satisfied are you with the upload flow?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Satisfied,Satisfied,1,False
+u014,s1,[single] How satisfied are you with the upload flow?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Satisfied,Very dissatisfied,1,False
+u015,s1,[single] How satisfied are you with the upload flow?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Satisfied,Dissatisfied,1,False
+u016,s1,[single] How satisfied are you with the upload flow?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Dissatisfied,Dissatisfied,1,False
+u017,s1,[single] How satisfied are you with the upload flow?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Dissatisfied,Very dissatisfied,1,False
+u000,s1,[single] How satisfied are you with the help center?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Satisfied,Satisfied,1,False
+u001,s1,[single] How satisfied are you with the help center?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Satisfied,Satisfied,1,False
+u002,s1,[single] How satisfied are you with the help center?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Neutral,Neutral,1,False
+u003,s1,[single] How satisfied are you with the help center?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Neutral,Very dissatisfied,1,False
+u004,s1,[single] How satisfied are you with the help center?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Dissatisfied,Very dissatisfied,1,False
+u005,s1,[single] How satisfied are you with the help center?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Satisfied,Satisfied,1,False
+u006,s1,[single] How satisfied are you with the help center?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Dissatisfied,Dissatisfied,1,False
+u007,s1,[single] How satisfied are you with the help center?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Dissatisfied,Dissatisfied,1,False
+u008,s1,[single] How satisfied are you with the help center?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Satisfied,Satisfied,1,False
+u009,s1,[single] How satisfied are you with the help center?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Very satisfied,Neutral,1,False
+u010,s1,[single] How satisfied are you with the help center?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Satisfied,Satisfied,1,False
+u011,s1,[single] How satisfied are you with the help center?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Neutral,Neutral,1,False
+u012,s1,[single] How satisfied are you with the help center?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Very dissatisfied,Very dissatisfied,1,False
+u013,s1,[single] How satisfied are you with the help center?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Very satisfied,Very satisfied,1,False
+u014,s1,[single] How satisfied are you with the help center?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Satisfied,Satisfied,1,False
+u015,s1,[single] How satisfied are you with the help center?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Dissatisfied,Dissatisfied,1,False
+u016,s1,[single] How satisfied are you with the help center?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Dissatisfied,Dissatisfied,1,False
+u017,s1,[single] How satisfied are you with the help center?,"[""Very dissatisfied"", ""Dissatisfied"", ""Neutral"", ""Satisfied"", ""Very satisfied""]",Neutral,Neutral,1,False
+u000,s1,[single] Which plan do you use?,"[""Free"", ""Basic"", ""Pro""]",Free,Free,1,False
+u001,s1,[single] Which plan do you use?,"[""Free"", ""Basic"", ""Pro""]",Free,Free,1,False
+u002,s1,[single] Which plan do you use?,"[""Free"", ""Basic"", ""Pro""]",Free,Free,1,False
+u003,s1,[single] Which plan do you use?,"[""Free"", ""Basic"", ""Pro""]",Free,Free,1,False
+u004,s1,[single] Which plan do you use?,"[""Free"", ""Basic"", ""Pro""]",Basic,Free,1,False
+u005,s1,[single] Which plan do you use?,"[""Free"", ""Basic"", ""Pro""]",Pro,Free,1,False
+u006,s1,[single] Which plan do you use?,"[""Free"", ""Basic"", ""Pro""]",Basic,Free,1,False
+u007,s1,[single] Which plan do you use?,"[""Free"", ""Basic"", ""Pro""]",Free,Free,1,False
+u008,s1,[single] Which plan do you use?,"[""Free"", ""Basic"", ""Pro""]",Basic,Basic,1,False
+u009,s1,[single] Which plan do you use?,"[""Free"", ""Basic"", ""Pro""]",Free,Free,1,False
+u010,s1,[single] Which plan do you use?,"[""Free"", ""Basic"", ""Pro""]",Free,Free,1,False
+u011,s1,[single] Which plan do you use?,"[""Free"", ""Basic"", ""Pro""]",Basic,Basic,1,False
+u012,s1,[single] Which plan do you use?,"[""Free"", ""Basic"", ""Pro""]",Free,Free,1,False
+u013,s1,[single] Which plan do you use?,"[""Free"", ""Basic"", ""Pro""]",Basic,Basic,1,False
+u014,s1,[single] Which plan do you use?,"[""Free"", ""Basic"", ""Pro""]",Basic,Free,1,False
+u015,s1,[single] Which plan do you use?,"[""Free"", ""Basic"", ""Pro""]",Basic,Basic,1,False
+u016,s1,[single] Which plan do you use?,"[""Free"", ""Basic"", ""Pro""]",Free,Free,1,False
+u017,s1,[single] Which plan do you use?,"[""Free"", ""Basic"", ""Pro""]",Basic,Basic,1,False
+u000,s1,[multiple] Which features do you use?,"[""Search"", ""Upload"", ""Analytics"", ""Comments""]",Search; Upload,Search; Upload,1,False
+u001,s1,[multiple] Which features do you use?,"[""Search"", ""Upload"", ""Analytics"", ""Comments""]",Upload; Analytics; Comments,Upload; Analytics; Comments,1,False
+u002,s1,[multiple] Which features do you use?,"[""Search"", ""Upload"", ""Analytics"", ""Comments""]",Search; Comments,Search; Comments,1,False
+u003,s1,[multiple] Which features do you use?,"[""Search"", ""Upload"", ""Analytics"", ""Comments""]",Search,Search,1,False
+u004,s1,[multiple] Which features do you use?,"[""Search"", ""Upload"", ""Analytics"", ""Comments""]",Search; Upload,Search; Upload,1,False
+u005,s1,[multiple] Which features do you use?,"[""Search"", ""Upload"", ""Analytics"", ""Comments""]",Search; Upload,Upload,1,False
+u006,s1,[multiple] Which features do you use?,"[""Search"", ""Upload"", ""Analytics"", ""Comments""]",Comments,Comments,1,False
+u007,s1,[multiple] Which features do you use?,"[""Search"", ""Upload"", ""Analytics"", ""Comments""]",Search; Upload; Comments,Search; Upload; Comments,1,False
+u008,s1,[multiple] Which features do you use?,"[""Search"", ""Upload"", ""Analytics"", ""Comments""]",Upload; Analytics; Comments,Upload; Analytics; Comments,1,False
+u009,s1,[multiple] Which features do you use?,"[""Search"", ""Upload"", ""Analytics"", ""Comments""]",Search; Upload; Analytics; Comments,Search; Upload; Analytics; Comments,1,False
+u010,s1,[multiple] Which features do you use?,"[""Search"", ""Upload"", ""Analytics"", ""Comments""]",Search; Upload; Analytics,Search; Upload; Analytics,1,False
+u011,s1,[multiple] Which features do you use?,"[""Search"", ""Upload"", ""Analytics"", ""Comments""]",Search,Search,1,False
+u012,s1,[multiple] Which features do you use?,"[""Search"", ""Upload"", ""Analytics"", ""Comments""]",Comments,Comments,1,False
+u013,s1,[multiple] Which features do you use?,"[""Search"", ""Upload"", ""Analytics"", ""Comments""]",Search; Upload; Comments,Search; Upload; Comments,1,False
+u014,s1,[multiple] Which features do you use?,"[""Search"", ""Upload"", ""Analytics"", ""Comments""]",Search; Upload,Search; Upload,1,False
+u015,s1,[multiple] Which features do you use?,"[""Search"", ""Upload"", ""Analytics"", ""Comments""]",Search; Upload; Analytics,Search; Upload; Analytics,1,False
+u016,s1,[multiple] Which features do you use?,"[""Search"", ""Upload"", ""Analytics"", ""Comments""]",Search; Upload,Search; Upload,1,False
+u017,s1,[multiple] Which features do you use?,"[""Search"", ""Upload"", ""Analytics"", ""Comments""]",Search; Upload,Search; Upload,1,False
+u000,s1,[open] What do you think about the editor?,[],"I love the editor, it saves me time.",I mostly upload on weekends.,1,False
+u001,s1,[open] What do you think about the editor?,[],"I love the editor, it saves me time.","I love the editor, it saves me time.",1,False
+u002,s1,[open] What do you think about the editor?,[],"I love the editor, it saves me time.","I love the editor, it saves me time.",1,False
+u003,s1,[open] What do you think about the editor?,[],I hate how slow the editor is.,I hate how slow the editor is.,1,False
+u004,s1,[open] What do you think about the editor?,[],"I love the editor, it saves me time.","I love the editor, it saves me time.",1,False
+u005,s1,[open] What do you think about the editor?,[],"I love the editor, it saves me time.","I love the editor, it saves me time.",1,False
+u006,s1,[open] What do you think about the editor?,[],I hate how slow the editor is.,I hate how slow the editor is.,1,False
+u007,s1,[open] What do you think about the editor?,[],"I love the editor, it saves me time.","I love the editor, it saves me time.",1,False
+u008,s1,[open] What do you think about the editor?,[],"Great tool, really fast.",I mostly upload on weekends.,1,False
+u009,s1,[open] What do you think about the editor?,[],I mostly upload on weekends.,I mostly upload on weekends.,1,False
+u010,s1,[open] What do you think about the editor?,[],,,1,False
+u011,s1,[open] What do you think about the editor?,[],"Great tool, really fast.",I mostly upload on weekends.,1,False
+u012,s1,[open] What do you think about the editor?,[],I hate how slow the editor is.,I mostly upload on weekends.,1,False
+u013,s1,[open] What do you think about the editor?,[],,I mostly upload on weekends.,1,False
+u014,s1,[open] What do you think about the editor?,[],"It keeps crashing, frustrating.","It keeps crashing, frustrating.",1,False
+u015,s1,[open] What do you think about the editor?,[],"Great tool, really fast.",I mostly upload on weekends.,1,False
+u016,s1,[open] What do you think about the editor?,[],I mostly upload on weekends.,I mostly upload on weekends.,1,False
+u017,s1,[open] What do you think about the editor?,[],,,1,False

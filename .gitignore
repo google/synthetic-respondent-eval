@@ -7,3 +7,8 @@ build/
 .venv/
 .pytest_cache/
 .DS_Store
+eval_out/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/

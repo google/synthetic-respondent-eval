@@ -1,0 +1,271 @@
+{
+  "specs": [
+    {
+      "study_id": "s1",
+      "rq_id": "rq1",
+      "research_question": "Question rq1",
+      "stakes": "p1_medium",
+      "checks": [
+        {
+          "type": "threshold",
+          "stat": {
+            "item": "[single] How satisfied are you with the editor?",
+            "options": [
+              "Satisfied",
+              "Very satisfied"
+            ]
+          },
+          "op": ">=",
+          "threshold": 0.3
+        }
+      ]
+    },
+    {
+      "study_id": "s1",
+      "rq_id": "rq2",
+      "research_question": "Question rq2",
+      "stakes": "p1_medium",
+      "checks": [
+        {
+          "type": "order",
+          "stat_a": {
+            "item": "[multiple] Which features do you use?",
+            "options": [
+              "Search"
+            ]
+          },
+          "stat_b": {
+            "item": "[multiple] Which features do you use?",
+            "options": [
+              "Analytics"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "study_id": "s1",
+      "rq_id": "rq3",
+      "research_question": "Question rq3",
+      "stakes": "p1_medium",
+      "checks": [
+        {
+          "type": "top_k",
+          "item": "[single] Which plan do you use?",
+          "k": 1,
+          "target_option": "Free"
+        }
+      ]
+    },
+    {
+      "study_id": "s1",
+      "rq_id": "rq4",
+      "research_question": "Question rq4",
+      "stakes": "p1_medium",
+      "checks": [
+        {
+          "type": "top_k_overlap",
+          "item": "[multiple] Which features do you use?",
+          "k": 2
+        }
+      ]
+    },
+    {
+      "study_id": "s1",
+      "rq_id": "rq5",
+      "research_question": "Question rq5",
+      "stakes": "p1_medium",
+      "checks": [
+        {
+          "type": "rank_corr",
+          "item": "[single] Which plan do you use?",
+          "min_tau": 0.6
+        }
+      ]
+    },
+    {
+      "study_id": "s1",
+      "rq_id": "rq6",
+      "research_question": "Question rq6",
+      "stakes": "p1_medium",
+      "checks": [
+        {
+          "type": "segment_order",
+          "stat": {
+            "item": "[single] How satisfied are you with the editor?",
+            "mean": true
+          },
+          "segment": {
+            "item": "Region",
+            "study_id": "Profile",
+            "group_a": [
+              "North"
+            ],
+            "group_b": [
+              "South"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "study_id": "s1",
+      "rq_id": "rq7",
+      "research_question": "Question rq7",
+      "stakes": "p1_medium",
+      "checks": [
+        {
+          "type": "diff_threshold",
+          "stat_a": {
+            "item": "[single] How satisfied are you with the editor?",
+            "options": [
+              "Satisfied",
+              "Very satisfied"
+            ]
+          },
+          "stat_b": {
+            "item": "[single] How satisfied are you with the upload flow?",
+            "options": [
+              "Satisfied",
+              "Very satisfied"
+            ]
+          },
+          "threshold": -0.5
+        }
+      ]
+    },
+    {
+      "study_id": "s1",
+      "rq_id": "rq8",
+      "research_question": "Question rq8",
+      "stakes": "p1_medium",
+      "checks": [
+        {
+          "type": "in_band",
+          "stat": {
+            "item": "[single] Which plan do you use?",
+            "options": [
+              "Pro"
+            ]
+          },
+          "band": [
+            0.0,
+            0.4
+          ]
+        }
+      ]
+    },
+    {
+      "study_id": "s1",
+      "rq_id": "rq9",
+      "research_question": "Question rq9",
+      "stakes": "p1_medium",
+      "checks": [
+        {
+          "type": "cross_item_rank_corr",
+          "min_tau": 0.3,
+          "stats": [
+            {
+              "item": "[single] How satisfied are you with the editor?",
+              "mean": true
+            },
+            {
+              "item": "[single] How satisfied are you with the upload flow?",
+              "mean": true
+            },
+            {
+              "item": "[single] How satisfied are you with the help center?",
+              "mean": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "study_id": "s1",
+      "rq_id": "rq10",
+      "research_question": "Question rq10",
+      "stakes": "p1_medium",
+      "checks": [
+        {
+          "type": "diff_of_diffs",
+          "stat_a": {
+            "item": "[single] How satisfied are you with the editor?",
+            "options": [
+              "Satisfied",
+              "Very satisfied"
+            ]
+          },
+          "stat_b": {
+            "item": "[single] How satisfied are you with the upload flow?",
+            "options": [
+              "Satisfied",
+              "Very satisfied"
+            ]
+          },
+          "segment": {
+            "item": "Region",
+            "study_id": "Profile",
+            "group_a": [
+              "North"
+            ],
+            "group_b": [
+              "South"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "study_id": "s1",
+      "rq_id": "rq11",
+      "research_question": "Question rq11",
+      "stakes": "p1_medium",
+      "checks": [
+        {
+          "type": "threshold",
+          "stat": {
+            "corr": {
+              "item_x": "[single] How satisfied are you with the editor?",
+              "item_y": "[single] How satisfied are you with the upload flow?",
+              "method": "pearson"
+            }
+          },
+          "op": ">=",
+          "threshold": 0.2
+        }
+      ]
+    },
+    {
+      "study_id": "s1",
+      "rq_id": "rq12",
+      "research_question": "Question rq12",
+      "stakes": "p1_medium",
+      "checks": [
+        {
+          "type": "threshold",
+          "stat": {
+            "item": "coded:s1:rq12:stance",
+            "options": [
+              "Positive"
+            ]
+          },
+          "op": ">=",
+          "threshold": 0.2
+        },
+        {
+          "type": "threshold",
+          "stat": {
+            "item": "[single] How satisfied are you with the editor?",
+            "options": [
+              "Satisfied",
+              "Very satisfied"
+            ]
+          },
+          "op": ">=",
+          "threshold": 0.2
+        }
+      ]
+    }
+  ]
+}

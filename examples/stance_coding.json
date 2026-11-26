@@ -1,0 +1,24 @@
+{
+  "rqs": [
+    {
+      "study_id": "s1",
+      "rq_id": "rq12",
+      "research_question": "How do respondents feel about the editor?",
+      "linked_items": [
+        "[open] What do you think about the editor?"
+      ],
+      "variables": [
+        {
+          "name": "stance",
+          "coding_question": "What stance does the answer take on the editor?",
+          "categories": [
+            "Positive",
+            "Negative",
+            "Not expressed"
+          ],
+          "multi": false
+        }
+      ]
+    }
+  ]
+}

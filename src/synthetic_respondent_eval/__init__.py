@@ -11,6 +11,9 @@
 # WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 # See the License for the specific language governing permissions and
 # limitations under the License.
-"""Offline evaluation suite for synthetic survey respondents and digital twins."""
+"""Lean offline evaluation of synthetic survey respondents.
 
-__version__ = "0.1.0"
+See SPEC.md in the repository for the contract implemented here.
+"""
+
+__version__ = "1.0.0"
