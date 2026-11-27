@@ -1,9 +1,7 @@
 # Synthetic Respondent Eval
 
-Offline Bring-Your-Own-Predictions (BYOP) Python evaluation suite and
-LLM-agnostic agent skill for benchmarking synthetic survey respondents,
-digital twins, and AI personas against matched human survey and interview
-ground truth.
+Offline evaluation suite for benchmarking synthetic survey respondents and
+digital twins against matched human survey and interview ground truth.
 
 > **Disclaimer:** This is not an officially supported Google product.
 > Eligibility for the
@@ -11,84 +9,105 @@ ground truth.
 > is determined by the
 > [Google Open Source Software Vulnerability Reward Program Rules](https://bughunters.google.com/about/rules/open-source/google-open-source-software-vulnerability-reward-program-rules).
 
-## What It Measures (Six-Metric Scorecard)
+## What It Does
 
-1. **Crowd Fidelity (`crowd_fidelity_fixed_ref`)**: Marginals recovery calibrated
-   between a uniform random clicker (`0%`) and a same-$N$ human reference panel
-   (`100%`).
-2. **Persona Lift (`persona_lift`)**: Individual prediction accuracy over the
-   study's leave-one-out human crowd modal/median answer (in percentage points).
-3. **Spread Fidelity (`spread_fidelity_fixed_ref`)**: Miller-Madow response
-   entropy recovery calibrated between single-option mode collapse (`0%`) and
-   real human spread (`100%`).
-4. **Relationship Fidelity (`relationship_fidelity_incl_collapsed`)**: Recovery
-   of the empirical inter-item Pearson correlation matrix across Likert items,
-   including zero-variance collapsed pairs.
-5. **Open-Ended Agreement (`cohens_kappa`)**: Side-blind, chance-corrected
-   Cohen's kappa on coded open-ended responses.
-6. **Decision Parity (`rq_match_rate` vs. `mean_human_ceiling`)**: Share of
-   pre-registered research hypotheses (`rq_specs.json`) on which the synthetic
-   panel agrees with the human panel, reported alongside the human bootstrap
-   ceiling and zero-shot baseline.
+1. **Pre-registration hand-holding**: Proposes a 5-role question catalog,
+   validates specs, runs a human self-check, locks spec hashes, and logs runs
+   in a tamper-evident SHA-256 ledger.
+2. **Six key metrics**: Computes crowd fidelity, persona lift, spread fidelity,
+   relationship fidelity, open-ended agreement, and decision parity with
+   persona-cluster bootstrap intervals and a finite-sample bias flag.
+3. **Side-blind open-ended coding**: Codes human and synthetic open-ended
+   answers separately with an LLM and reports Cohen's kappa.
+4. **Decision parity**: Grades pre-registered research-question (RQ) checks on
+   human and synthetic panels alongside a bootstrap human ceiling.
+5. **Zero-shot forecaster**: Predicts aggregate option shares without personas
+   and grades them on the same RQs.
 
 ## Installation
 
+This package is not on PyPI. Install from GitHub or a local checkout:
+
 ```bash
-pip install -e .
+pip install git+https://github.com/google/synthetic-respondent-eval
+pip install -e ".[dev]"       # local editable install with pytest and ruff
+pip install -e ".[parquet]"   # optional Parquet input support
 ```
 
 ## Quick Start
 
+The quickstart uses `examples/`, which is included in a git checkout (not in
+the installed wheel). Write outputs to a git-ignored directory such as
+`./eval_out`. The example below uses `examples.offline_llm:make_backend` as a
+deterministic stand-in for `--llm gemini`.
+
+<!-- quickstart:start -->
 ```bash
-# 1. Propose an initial 5-role question catalog
-synthetic-respondent-eval \
-  --predictions_parquet=./data/all_predictions.parquet \
-  --profile_csv=./data/consolidated_data.csv \
-  --output_dir=./eval_out/catalog_draft \
-  --analyses=catalog
+PYTHONPATH=. synthetic-respondent-eval check \
+  --predictions examples/predictions.csv --profile examples/profile.csv \
+  --catalog examples/questions_catalog.csv --rq_specs examples/rq_specs.json \
+  --coding_spec examples/stance_coding.json --out ./eval_out/run1
 
-# 2. Run the human ground-truth self-check and lock specs
-synthetic-respondent-eval \
-  --predictions_parquet=./data/all_predictions.parquet \
-  --profile_csv=./data/consolidated_data.csv \
-  --questions_catalog_csv=./specs/questions_catalog.csv \
-  --rq_specs_json=./specs/rq_specs.json \
-  --output_dir=./eval_out/rq_self_check \
-  --ledger_jsonl=./eval_out/eval_run_ledger.jsonl \
-  --analyses=catalog,rq \
-  --rq_self_check=true
+PYTHONPATH=. synthetic-respondent-eval code \
+  --predictions examples/predictions.csv --coding_spec examples/stance_coding.json \
+  --llm examples.offline_llm:make_backend --out ./eval_out/run1
 
-# 3. Score synthetic respondent predictions offline
-synthetic-respondent-eval \
-  --predictions_parquet=./data/all_predictions.parquet \
-  --profile_csv=./data/consolidated_data.csv \
-  --questions_catalog_csv=./specs/questions_catalog.csv \
-  --rq_specs_json=./specs/rq_specs.json \
-  --human_ceiling_ref_csv=./eval_out/rq_self_check/rq_level/rq_level_rqs_self_check.csv \
-  --output_dir=./eval_out/main \
-  --ledger_jsonl=./eval_out/eval_run_ledger.jsonl
+PYTHONPATH=. synthetic-respondent-eval lock \
+  --predictions examples/predictions.csv --profile examples/profile.csv \
+  --catalog examples/questions_catalog.csv --rq_specs examples/rq_specs.json \
+  --coding_spec examples/stance_coding.json --coded_labels ./eval_out/run1/coded_labels.csv \
+  --out ./eval_out/run1
 
-# 4. Run validity extensions (inter-item structure, PPI++, Likert bias)
-synthetic-respondent-validity \
-  --predictions_parquet=./data/all_predictions.parquet \
-  --profile_csv=./data/consolidated_data.csv \
-  --questions_catalog_csv=./specs/questions_catalog.csv \
-  --structure_reference_csv=./data/full_panel_reference.csv \
-  --output_dir=./eval_out/main/validity_extensions
+PYTHONPATH=. synthetic-respondent-eval forecast \
+  --predictions examples/predictions.csv --profile examples/profile.csv \
+  --catalog examples/questions_catalog.csv --rq_specs examples/rq_specs.json \
+  --coding_spec examples/stance_coding.json --coded_labels ./eval_out/run1/coded_labels.csv \
+  --llm examples.offline_llm:make_backend --out ./eval_out/forecast
 
-# 5. Compare two or more arms with paired bootstrap and McNemar tests
-synthetic-respondent-compare \
-  --run_dirs=./eval_out/no_info,./eval_out/grounded \
-  --labels=no_info,grounded \
-  --output_dir=./eval_out/paired_comparison
+# For a second arm, reuse frozen human codes via: code --human_codes ./eval_out/run1/00_locked_specs/frozen_human_codes.csv
+PYTHONPATH=. synthetic-respondent-eval score \
+  --predictions examples/predictions.csv --profile examples/profile.csv \
+  --catalog examples/questions_catalog.csv --rq_specs examples/rq_specs.json \
+  --coding_spec examples/stance_coding.json --coded_labels ./eval_out/run1/coded_labels.csv \
+  --forecast_dir ./eval_out/forecast --out ./eval_out/run1
+
+PYTHONPATH=. synthetic-respondent-eval status --out ./eval_out/run1
+```
+<!-- quickstart:end -->
+
+## Scorecard
+
+`score` writes `scorecard.md` (first line: `Pre-registered: yes` or
+`NOT PRE-REGISTERED`) and `metrics.csv`, which report `crowd_fidelity`,
+`persona_lift`, `spread_fidelity`, `relationship_fidelity_incl_collapsed`,
+`cohens_kappa`, and `raw_parity` / `normalized_parity` next to the human
+bootstrap ceiling (plus `forecast_*` rows when `--forecast_dir` is passed).
+It also writes `parity_rqs.csv`, `parity_checks.csv`, `coding_agreement.csv`
+(when `--coded_labels` is passed), and `run_manifest.json` (hashes, flags,
+counts, and ledger head).
+
+## Custom LLM Serving
+
+`code` and `forecast` accept `--llm package.module:factory`:
+
+```python
+from synthetic_respondent_eval.llm import FunctionBackend
+
+def make_backend(model=None, temperature=0.0):
+  def call_model(prompt: str, system: str | None = None) -> dict:
+    # Call your model endpoint here and return a parsed JSON dict.
+    return {"label": "Not expressed", "evidence": ""}
+  return FunctionBackend(call_model, name="custom", model=model or "default")
 ```
 
-## Agent Skill
+## Data and Privacy
 
-This repository includes an LLM-agnostic agent skill in
-[`skills/synthetic-respondent-eval/SKILL.md`](skills/synthetic-respondent-eval/SKILL.md)
-with reference guides for input/output schemas, the 10-check hypothesis DSL,
-zero-shot forecasting, and side-blind open-ended stance coding:
+Outputs contain respondent-level data and coded quotes. Write `--out` and
+`--ledger` outside version control (for example `./eval_out`, which is
+git-ignored). Only `code` and `forecast` make network calls; they send
+question and answer text to the configured `--llm` provider.
+
+## Agent Skill
 
 - [`skills/synthetic-respondent-eval/SKILL.md`](skills/synthetic-respondent-eval/SKILL.md)
 - [`skills/synthetic-respondent-eval/references/schemas_and_check_dsl.md`](skills/synthetic-respondent-eval/references/schemas_and_check_dsl.md)
@@ -97,7 +116,8 @@ zero-shot forecasting, and side-blind open-ended stance coding:
 ## Running Tests
 
 ```bash
-python3 -m unittest discover -s tests -p "*_test.py"
+pip install -e ".[dev]"
+pytest
 ```
 
 ## License
