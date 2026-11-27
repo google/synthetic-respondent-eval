@@ -1,0 +1,7 @@
+study_id,question_text,question_id,question_type,question_role,notes
+s1,[multiple] Which features do you use?,,multi_select,standard_target,default
+s1,[open] What do you think about the editor?,,open_ended_text,standard_target,open-ended (scored via coded labels)
+s1,[single] How satisfied are you with the editor?,,likert_ordinal,standard_target,default
+s1,[single] How satisfied are you with the help center?,,likert_ordinal,standard_target,default
+s1,[single] How satisfied are you with the upload flow?,,likert_ordinal,standard_target,default
+s1,[single] Which plan do you use?,,categorical_nominal,standard_target,default
